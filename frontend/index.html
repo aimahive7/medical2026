@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="SHOBHA MEDICAL STORES - Your trusted medical shop in Nanded for genuine medicines, healthcare products, lab tests, and doctor consultations. Order via WhatsApp.">
+  <meta name="keywords"
+    content="medical store, pharmacy, Nanded, medicines, healthcare, lab tests, doctor consultation">
+  <meta name="author" content="SHOBHA MEDICAL STORES">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SHOBHA MEDICAL STORES - Nanded's Trusted Pharmacy">
+  <meta property="og:description" content="Order genuine medicines on WhatsApp. Fast delivery in Nanded.">
+  <meta property="og:type" content="website">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Pharmacy",
+    "name": "SHOBHA MEDICAL STORES",
+    "telephone": "+919028670610",
+    "email": "shobhamedicalstores01@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ND41, SAMBHAJI CHOWK, OPPOSITE VATSALYA HOSPITAL",
+      "addressLocality": "CIDCO Nanded",
+      "postalCode": "431603",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "19.1383",
+      "longitude": "77.3210"
+    }
+  }
+  </script>
+
+  <title>SHOBHA MEDICAL STORES | Order Medicines Online in Nanded</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">💊</span>
+        <span>SHOBHA MEDICAL</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="medicines.html" class="nav-link">Medicines</a></li>
+          <li><a href="offers.html" class="nav-link">Offers</a></li>
+          <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+          <li><a href="labtests.html" class="nav-link">Lab Tests</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="cart-btn" onclick="Cart.toggleSidebar()">
+          🛒
+          <span class="cart-badge">0</span>
+        </button>
+        <button class="menu-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">✅ Trusted Since 2010</span>
+        <h1 class="hero-title">
+          Order Medicines on<br><span>WhatsApp</span>
+        </h1>
+        <p class="hero-description">
+          Get genuine medicines delivered to your doorstep in Nanded.
+          Simply send us your prescription on WhatsApp!
+        </p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/919028670610?text=Hello%20SHOBHA%20MEDICAL%20STORES%2C%20I%20want%20to%20order%20medicines."
+            class="btn btn-whatsapp btn-lg">
+            📱 Order on WhatsApp
+          </a>
+          <a href="medicines.html" class="btn btn-outline btn-lg">
+            Browse Medicines
+          </a>
+        </div>
+        <div class="hero-location" onclick="LocationService.promptLocationChange()" style="cursor: pointer;">
+          <span class="hero-location-icon">📍</span>
+          <div class="hero-location-text">
+            Delivering to<br>
+            <strong id="location-text">Nanded, Maharashtra</strong>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div
+          style="background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%); border-radius: 20px; height: 400px; display: flex; align-items: center; justify-content: center; font-size: 8rem;">
+          🏥
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Browse <span>Categories</span></h2>
+        <p class="section-description">Find everything you need for your health</p>
+      </div>
+      <div class="categories-grid reveal" id="categories-grid"></div>
+    </div>
+  </section>
+
+  <!-- Offers Section -->
+  <section class="section offers-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Special <span>Offers</span></h2>
+        <p class="section-description">Save big on your medicine orders</p>
+      </div>
+      <div class="offers-grid reveal" id="offers-grid"></div>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="trust-section">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">✅</div>
+          <h3 class="trust-title">100% Genuine</h3>
+          <p class="trust-description">All medicines sourced from authorized distributors</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">🚀</div>
+          <h3 class="trust-title">Fast Delivery</h3>
+          <p class="trust-description">Same day delivery in Nanded city</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">💬</div>
+          <h3 class="trust-title">Easy WhatsApp Order</h3>
+          <p class="trust-description">Just send your prescription, we'll do the rest</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">💰</div>
+          <h3 class="trust-title">Best Prices</h3>
+          <p class="trust-description">Competitive prices with regular discounts</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Popular <span>Products</span></h2>
+        <p class="section-description">Most ordered items by our customers</p>
+      </div>
+      <div class="products-grid reveal" id="products-grid"></div>
+      <div class="text-center mt-3">
+        <a href="medicines.html" class="btn btn-primary">View All Medicines →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon">💊</span>
+            <span>SHOBHA MEDICAL</span>
+          </div>
+          <p>Your trusted medical store in Nanded providing genuine medicines, healthcare products, and consultation
+            services since 2010.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="medicines.html">Medicines</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="doctors.html">Consult Doctors</a></li>
+            <li><a href="labtests.html">Lab Tests</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="medicines.html?cat=Allopathic">Allopathic</a></li>
+            <li><a href="medicines.html?cat=Ayurvedic">Ayurvedic</a></li>
+            <li><a href="medicines.html?cat=Homeopathy">Homeopathy</a></li>
+            <li><a href="medicines.html?cat=Vitamins">Vitamins</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>📞 9028670610</li>
+            <li>📧 shobhamedicalstores01@gmail.com</li>
+            <li>📍 CIDCO Nanded, Maharashtra</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SHOBHA MEDICAL STORES. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-buttons">
+    <a href="https://wa.me/919028670610" class="floating-btn floating-whatsapp" title="Chat on WhatsApp">💬</a>
+    <a href="tel:+919028670610" class="floating-btn floating-call" title="Call Us">📞</a>
+  </div>
+
+  <script src="js/location.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async function () {
+      // Render categories
+      const catGrid = document.getElementById('categories-grid');
+      if (catGrid) Renderer.categories(catGrid);
+
+      // Render offers
+      const offersGrid = document.getElementById('offers-grid');
+      if (offersGrid) {
+        const offers = await ApiService.get('/offers');
+        Renderer.offers(offersGrid, offers);
+      }
+
+      // Render products
+      const productsGrid = document.getElementById('products-grid');
+      if (productsGrid) {
+        const products = await ApiService.get('/products');
+        Renderer.products(productsGrid, products?.slice(0, 6));
+      }
+    });
+  </script>
+</body>
+
+</html>

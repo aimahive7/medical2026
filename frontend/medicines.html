@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse medicines at SHOBHA MEDICAL STORES - Allopathic, Ayurvedic, Homeopathy, Vitamins, Baby Care & more. Order on WhatsApp.">
+    <title>Medicines | SHOBHA MEDICAL STORES</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="page-loader">
+        <div class="spinner"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo"><span class="logo-icon">💊</span><span>SHOBHA MEDICAL</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="medicines.html" class="nav-link active">Medicines</a></li>
+                    <li><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+                    <li><a href="labtests.html" class="nav-link">Lab Tests</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="cart-btn" onclick="Cart.toggleSidebar()">
+                    🛒
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="menu-toggle"><span></span><span></span><span></span></button>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: var(--header-height);">
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1 class="section-title">All <span>Medicines</span></h1>
+                    <p class="section-description">Browse our complete collection of healthcare products</p>
+                </div>
+
+                <div class="subcategory-pills" id="filter-pills"></div>
+                <div class="products-grid" id="products-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© 2026 SHOBHA MEDICAL STORES. All rights reserved. | 📞 9028670610</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/919028670610" class="floating-btn floating-whatsapp">💬</a>
+        <a href="tel:+919028670610" class="floating-btn floating-call">📞</a>
+    </div>
+
+    <script src="js/location.js"></script>
+    <script src="js/whatsapp.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        let allProducts = [];
+        let currentFilter = null;
+
+        window.filterProducts = function (subCategory) {
+            currentFilter = subCategory;
+            const grid = document.getElementById('products-grid');
+            Renderer.products(grid, allProducts, subCategory);
+            Renderer.subCategoryPills(document.getElementById('filter-pills'), subCategory);
+        };
+
+        document.addEventListener('DOMContentLoaded', async function () {
+            Renderer.subCategoryPills(document.getElementById('filter-pills'));
+
+            const products = await ApiService.get('/products');
+            allProducts = products || STATIC_DATA.products;
+
+            const urlParams = new URLSearchParams(window.location.search);
+            const catParam = urlParams.get('cat');
+            if (catParam) {
+                filterProducts(catParam);
+            } else {
+                Renderer.products(document.getElementById('products-grid'), allProducts);
+            }
+        });
+    </script>
+</body>
+
+</html>

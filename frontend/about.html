@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About SHOBHA MEDICAL STORES - Nanded's trusted pharmacy since 2010. Genuine medicines, healthcare products, and customer care.">
+    <title>About Us | SHOBHA MEDICAL STORES</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="page-loader">
+        <div class="spinner"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo"><span class="logo-icon">💊</span><span>SHOBHA MEDICAL</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="medicines.html" class="nav-link">Medicines</a></li>
+                    <li><a href="offers.html" class="nav-link">Offers</a></li>
+                    <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+                    <li><a href="labtests.html" class="nav-link">Lab Tests</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="cart-btn" onclick="Cart.toggleSidebar()">
+                    🛒
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="menu-toggle"><span></span><span></span><span></span></button>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: var(--header-height);">
+        <section class="section about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h1 style="font-size: 2.5rem; color: var(--dark); margin-bottom: 1.5rem;">
+                            About <span style="color: var(--primary);">SHOBHA MEDICAL STORES</span>
+                        </h1>
+                        <p>
+                            SHOBHA MEDICAL STORES is a trusted medical shop in Nanded providing genuine medicines,
+                            healthcare products, lab test support, and doctor consultation assistance since 2010.
+                        </p>
+                        <p>
+                            Customer safety and care is our priority. We source all our medicines directly from
+                            authorized distributors to ensure 100% authenticity. Our trained staff is always
+                            ready to help you with your healthcare needs.
+                        </p>
+                        <p>
+                            Located at CIDCO Nanded, opposite Vatsalya Hospital, we serve thousands of customers
+                            every month with fast, reliable service and competitive prices.
+                        </p>
+
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <div class="about-feature-icon">✅</div>
+                                <span>100% Genuine Medicines from authorized sources</span>
+                            </div>
+                            <div class="about-feature">
+                                <div class="about-feature-icon">🚀</div>
+                                <span>Same-day delivery within Nanded city</span>
+                            </div>
+                            <div class="about-feature">
+                                <div class="about-feature-icon">💬</div>
+                                <span>Easy ordering via WhatsApp</span>
+                            </div>
+                            <div class="about-feature">
+                                <div class="about-feature-icon">👨‍⚕️</div>
+                                <span>Expert pharmacist consultation available</span>
+                            </div>
+                            <div class="about-feature">
+                                <div class="about-feature-icon">💰</div>
+                                <span>Competitive prices with regular discounts</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 2rem;">
+                            <a href="https://wa.me/919028670610" class="btn btn-whatsapp">📱 Chat With Us</a>
+                            <a href="contact.html" class="btn btn-outline" style="margin-left: 1rem;">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <div class="about-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.123456789!2d77.321!3d19.1383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDA4JzE4LjAiTiA3N8KwMTknMTUuNiJF!5e0!3m2!1sen!2sin!4v1234567890"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                        <div style="padding: 1.5rem; background: var(--gray-100);">
+                            <h3 style="margin-bottom: 0.5rem;">📍 Our Location</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem;">
+                                ND41, SAMBHAJI CHOWK, OPPOSITE VATSALYA HOSPITAL,<br>
+                                CIDCO NANDED 431603, Maharashtra, India
+                            </p>
+                            <a href="https://maps.app.goo.gl/4Ucw1ytoVCGYsc6LA" target="_blank"
+                                class="btn btn-primary btn-sm" style="margin-top: 1rem;">
+                                Open in Google Maps →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© 2026 SHOBHA MEDICAL STORES. All rights reserved. | 📞 9028670610</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/919028670610" class="floating-btn floating-whatsapp">💬</a>
+        <a href="tel:+919028670610" class="floating-btn floating-call">📞</a>
+    </div>
+
+    <script src="js/location.js"></script>
+    <script src="js/whatsapp.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
